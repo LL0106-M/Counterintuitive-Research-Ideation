@@ -1,0 +1,4 @@
+interface:
+  display_name: "Counterintuitive Research Ideation"
+  short_description: "生成、筛选并深化反直觉且可证伪的科研 Idea"
+  default_prompt: "Use $counterintuitive-research-ideation to generate and develop surprising, falsifiable research ideas from these observations."
